@@ -1,7 +1,50 @@
-# DiskScope
+<p align="center">
+  <img src="packaging/diskscope.png" width="96" alt="Ícone do DiskScope">
+</p>
 
+<h1 align="center">DiskScope</h1>
+
+<p align="center">
 Gerenciador de discos e partições para Linux, no estilo do Gerenciamento de Disco do Windows,
-distribuído como AppImage. Desenvolvido por **Samuel Gomes**.
+distribuído como AppImage. Visual do KDE Plasma 6. Desenvolvido por <b>Samuel Gomes</b>.
+</p>
+
+<p align="center">
+  <a href="https://github.com/samgomes-tools/DiskScope/releases/latest"><b>⬇ Baixar a versão mais recente</b></a>
+</p>
+
+![DiskScope — discos e partições](docs/screenshots/discos-escuro.png)
+
+## Capturas de tela
+
+O visual segue o seu KDE Plasma: cores, cor de destaque, fonte e tema claro ou escuro.
+
+| Tema claro | Recuperar dados |
+|---|---|
+| ![Tema claro](docs/screenshots/discos-claro.png) | ![Recuperar dados](docs/screenshots/recuperar-dados.png) |
+| **Montagem automática (fstab)** | **Janela estreita: barra lateral recolhida** |
+| ![Montagem automática](docs/screenshots/montagem-automatica.png) | ![Janela estreita](docs/screenshots/janela-estreita.png) |
+| **Novo volume** | **Aviso de atualização** |
+| ![Novo volume](docs/screenshots/novo-volume.png) | ![Atualização](docs/screenshots/atualizacao.png) |
+
+<details>
+<summary><b>Animações</b> (troca de página, destaque da barra lateral, barra recolhível)</summary>
+
+![Animações](docs/screenshots/animacoes.gif)
+
+</details>
+
+## Instalar
+
+Baixe o `DiskScope-<versão>-x86_64.AppImage` em
+[Releases](https://github.com/samgomes-tools/DiskScope/releases/latest) e rode:
+
+```bash
+chmod +x DiskScope-*-x86_64.AppImage
+./DiskScope-*-x86_64.AppImage
+```
+
+O app se atualiza sozinho pelas Releases deste repositório.
 
 ## Funções
 
