@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+build/
+AppDir/
+*.AppImage
+*.appimage
+SHA256SUMS

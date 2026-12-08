@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=DiskScope
+GenericName=Gerenciador de Discos
+Comment=Gerenciamento de discos e partições (criar, excluir, redimensionar, formatar)
+Exec=diskscope
+Icon=diskscope
+Terminal=false
+Categories=System;Utility;
+Keywords=disco;partição;partition;disk;gparted;format;resize;
