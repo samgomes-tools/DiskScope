@@ -107,5 +107,9 @@ sudo python3 tests/run_tests.py
 
 ## Licença e créditos
 
+O DiskScope é software livre, distribuído sob a **GNU General Public License versão 3** (GPL-3.0):
+você pode usar, estudar, modificar e redistribuir, desde que as versões modificadas continuem sob a
+mesma licença. Veja o texto completo em [LICENSE](LICENSE).
+
 Desenvolvido por Samuel Gomes. Usa as ferramentas livres util-linux, parted, e2fsprogs, ntfs-3g,
 dosfstools, Sleuth Kit, TestDisk/PhotoRec, entre outras, instaladas pelo sistema.
